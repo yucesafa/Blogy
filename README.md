@@ -1,1 +1,1 @@
-# Blogy
+# Blogy.WebUI
